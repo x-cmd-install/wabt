@@ -14,11 +14,11 @@ x install wabt
 
 ## Code insight
 
-Total: **98,404** lines of code across **212** files in the top 5 languages.
+Total: **98,504** lines of code across **213** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 48,439 | 2,757 | 6,487 | 82 |
+| Cpp | 48,539 | 2,782 | 6,497 | 83 |
 | WebAssembly | 28,213 | 305 | 1,854 | 36 |
 | CHeader | 9,029 | 2,030 | 1,949 | 63 |
 | C | 3,887 | 404 | 591 | 17 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.42` (2026-09-15)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 8,224 · **Forks**: 846 · **Open issues**: 871 · **Contributors**: 195
+- **Stars**: 8,225 · **Forks**: 846 · **Open issues**: 871 · **Contributors**: 195
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 1768 · **Open PRs**: 66 · **Closed issues**: 697 · **Open issues**: 174 · **Commits**: 2668
+- **Releases**: 42 · **Merged PRs**: 1769 · **Open PRs**: 65 · **Closed issues**: 697 · **Open issues**: 174 · **Commits**: 2669
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 9 | 0 | 0 | 5 |
-| last60d | 2026-09-30 | 0 | 24 | 17 | 11 | 2 | 26 |
-| 90d | 2026-08-31 | 1 | 42 | 22 | 14 | 3 | 47 |
-| last180d | 2026-06-02 | 1 | 114 | 25 | 18 | 5 | 118 |
-| 360d | 2025-12-04 | 3 | 152 | 29 | 25 | 24 | 156 |
-| last720d | 2024-12-09 | 6 | 207 | 46 | 60 | 56 | 214 |
+| 30d | 2026-10-31 | 0 | 5 | 8 | 0 | 0 | 6 |
+| last60d | 2026-10-01 | 0 | 24 | 16 | 11 | 2 | 27 |
+| 90d | 2026-09-01 | 1 | 43 | 20 | 14 | 3 | 48 |
+| last180d | 2026-06-03 | 1 | 115 | 24 | 18 | 5 | 119 |
+| 360d | 2025-12-05 | 3 | 153 | 28 | 24 | 22 | 157 |
+| last720d | 2024-12-10 | 6 | 208 | 45 | 60 | 56 | 215 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:40:20Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:52:02Z._
