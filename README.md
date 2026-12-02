@@ -14,11 +14,11 @@ x install wabt
 
 ## Code insight
 
-Total: **98,504** lines of code across **213** files in the top 5 languages.
+Total: **98,505** lines of code across **213** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 48,539 | 2,782 | 6,497 | 83 |
+| Cpp | 48,540 | 2,784 | 6,497 | 83 |
 | WebAssembly | 28,213 | 305 | 1,854 | 36 |
 | CHeader | 9,029 | 2,030 | 1,949 | 63 |
 | C | 3,887 | 404 | 591 | 17 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.42` (2026-09-15)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 12
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 1769 · **Open PRs**: 68 · **Closed issues**: 697 · **Open issues**: 174 · **Commits**: 2669
+- **Releases**: 42 · **Merged PRs**: 1770 · **Open PRs**: 67 · **Closed issues**: 697 · **Open issues**: 174 · **Commits**: 2670
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 5 | 11 | 0 | 0 | 6 |
-| last60d | 2026-10-02 | 0 | 24 | 19 | 11 | 2 | 27 |
-| 90d | 2026-09-02 | 1 | 43 | 23 | 14 | 3 | 48 |
-| last180d | 2026-06-04 | 1 | 115 | 27 | 18 | 5 | 119 |
-| 360d | 2025-12-06 | 3 | 153 | 31 | 24 | 22 | 157 |
-| last720d | 2024-12-11 | 6 | 208 | 48 | 60 | 56 | 215 |
+| 30d | 2026-11-02 | 0 | 4 | 10 | 0 | 0 | 7 |
+| last60d | 2026-10-03 | 0 | 25 | 18 | 11 | 2 | 28 |
+| 90d | 2026-09-03 | 1 | 44 | 22 | 14 | 3 | 49 |
+| last180d | 2026-06-05 | 1 | 115 | 26 | 18 | 5 | 120 |
+| 360d | 2025-12-07 | 3 | 154 | 30 | 24 | 22 | 158 |
+| last720d | 2024-12-12 | 6 | 209 | 47 | 60 | 56 | 216 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:05:51Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:28:56Z._
