@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,232 · **Forks**: 848 · **Open issues**: 871 · **Contributors**: 195
+- **Stars**: 8,235 · **Forks**: 848 · **Open issues**: 871 · **Contributors**: 195
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 1770 · **Open PRs**: 67 · **Closed issues**: 697 · **Open issues**: 174 · **Commits**: 2670
+- **Releases**: 42 · **Merged PRs**: 1770 · **Open PRs**: 67 · **Closed issues**: 698 · **Open issues**: 173 · **Commits**: 2670
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 10 | 0 | 0 | 7 |
-| last60d | 2026-10-07 | 0 | 24 | 18 | 11 | 2 | 28 |
-| 90d | 2026-09-07 | 1 | 39 | 22 | 13 | 3 | 49 |
-| last180d | 2026-06-09 | 1 | 113 | 26 | 18 | 5 | 120 |
-| 360d | 2025-12-11 | 3 | 154 | 30 | 22 | 22 | 158 |
-| last720d | 2024-12-16 | 6 | 209 | 47 | 60 | 56 | 216 |
+| 30d | 2026-11-08 | 0 | 4 | 10 | 0 | 0 | 6 |
+| last60d | 2026-10-09 | 0 | 22 | 18 | 10 | 2 | 27 |
+| 90d | 2026-09-09 | 1 | 38 | 21 | 12 | 2 | 48 |
+| last180d | 2026-06-11 | 1 | 113 | 26 | 18 | 5 | 116 |
+| 360d | 2025-12-13 | 3 | 154 | 30 | 23 | 21 | 158 |
+| last720d | 2024-12-18 | 6 | 209 | 47 | 61 | 55 | 216 |
 
 ## Release assets
 
@@ -81,6 +81,24 @@ Lowest-scoring checks:
 | [wabt-1.0.42.tar.xz](https://github.com/WebAssembly/wabt/releases/download/1.0.42/wabt-1.0.42.tar.xz) | 7.2 MiB | `other` |
 | [wabt-1.0.42.tar.xz.sha256](https://github.com/WebAssembly/wabt/releases/download/1.0.42/wabt-1.0.42.tar.xz.sha256) | 85 B | `other` |
 
+## Distribution status
+
+Reported by **88** distros on [repology.org](https://repology.org/project/wabt). **24** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.0.42+~cs1.0.39` | ⚠️ outdated |
+| Debian 14 | `1.0.42+~cs1.0.39` | ⚠️ outdated |
+| Debian 13 | `1.0.36+~cs1.0.36` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.0.36+~cs1.0.36` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.0.34+dsfg2+~cs1.0.32` | ⚠️ outdated |
+| Arch | `1.0.42` | ✅ latest |
+| Homebrew | `1.0.42` | ✅ latest |
+| Fedora rawhide | `1.0.42` | ✅ latest |
+| Nix unstable | `1.0.41` | ⚠️ outdated |
+| Void | `1.0.41` | ⚠️ outdated |
+| Alpine edge | `1.0.41` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wabt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +108,4 @@ Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:48:15Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:44:32Z._
