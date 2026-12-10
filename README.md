@@ -14,13 +14,13 @@ x install wabt
 
 ## Code insight
 
-Total: **98,505** lines of code across **213** files in the top 5 languages.
+Total: **98,515** lines of code across **213** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 48,540 | 2,784 | 6,497 | 83 |
 | WebAssembly | 28,213 | 305 | 1,854 | 36 |
-| CHeader | 9,029 | 2,030 | 1,949 | 63 |
+| CHeader | 9,029 | 2,031 | 1,949 | 63 |
 | C | 3,887 | 404 | 591 | 17 |
 | Python | 3,156 | 336 | 647 | 14 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.42` (2026-09-15)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-10
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 8,234 · **Forks**: 849 · **Open issues**: 871 · **Contributors**: 195
+- **Stars**: 8,234 · **Forks**: 849 · **Open issues**: 871 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 1770 · **Open PRs**: 68 · **Closed issues**: 698 · **Open issues**: 173 · **Commits**: 2670
+- **Releases**: 42 · **Merged PRs**: 1773 · **Open PRs**: 65 · **Closed issues**: 698 · **Open issues**: 173 · **Commits**: 2673
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 4 | 10 | 0 | 0 | 6 |
-| last60d | 2026-10-10 | 0 | 21 | 19 | 10 | 2 | 27 |
-| 90d | 2026-09-10 | 1 | 38 | 22 | 12 | 2 | 48 |
-| last180d | 2026-06-12 | 1 | 113 | 27 | 18 | 5 | 116 |
-| 360d | 2025-12-14 | 3 | 154 | 31 | 23 | 21 | 158 |
-| last720d | 2024-12-19 | 6 | 209 | 48 | 61 | 55 | 215 |
+| 30d | 2026-11-10 | 0 | 7 | 7 | 0 | 0 | 9 |
+| last60d | 2026-10-11 | 0 | 24 | 16 | 10 | 2 | 30 |
+| 90d | 2026-09-11 | 1 | 41 | 18 | 12 | 2 | 51 |
+| last180d | 2026-06-13 | 1 | 115 | 24 | 18 | 5 | 119 |
+| 360d | 2025-12-15 | 3 | 157 | 28 | 23 | 21 | 161 |
+| last720d | 2024-12-20 | 6 | 212 | 45 | 60 | 55 | 218 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:53:24Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:50:18Z._
