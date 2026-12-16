@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,241 · **Forks**: 853 · **Open issues**: 871 · **Contributors**: 198
+- **Stars**: 8,241 · **Forks**: 854 · **Open issues**: 871 · **Contributors**: 198
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 1776 · **Open PRs**: 70 · **Closed issues**: 698 · **Open issues**: 173 · **Commits**: 2676
+- **Releases**: 42 · **Merged PRs**: 1776 · **Open PRs**: 71 · **Closed issues**: 698 · **Open issues**: 173 · **Commits**: 2676
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 8 | 14 | 0 | 0 | 11 |
-| last60d | 2026-10-16 | 0 | 24 | 21 | 9 | 2 | 28 |
-| 90d | 2026-09-16 | 0 | 38 | 25 | 11 | 2 | 39 |
-| last180d | 2026-06-18 | 1 | 115 | 31 | 18 | 5 | 114 |
-| 360d | 2025-12-20 | 3 | 160 | 35 | 22 | 21 | 164 |
-| last720d | 2024-12-25 | 6 | 215 | 52 | 60 | 55 | 221 |
+| 30d | 2026-11-16 | 0 | 8 | 13 | 0 | 0 | 11 |
+| last60d | 2026-10-17 | 0 | 24 | 19 | 9 | 2 | 28 |
+| 90d | 2026-09-17 | 0 | 38 | 24 | 11 | 2 | 39 |
+| last180d | 2026-06-19 | 1 | 113 | 30 | 18 | 5 | 114 |
+| 360d | 2025-12-21 | 3 | 160 | 34 | 22 | 21 | 164 |
+| last720d | 2024-12-26 | 6 | 215 | 51 | 60 | 54 | 221 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:51:01Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:19:24Z._
