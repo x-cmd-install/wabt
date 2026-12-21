@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 7 | 17 | 0 | 0 | 11 |
-| last60d | 2026-10-21 | 0 | 21 | 22 | 4 | 1 | 28 |
-| 90d | 2026-09-21 | 0 | 34 | 30 | 11 | 2 | 39 |
-| last180d | 2026-06-23 | 1 | 103 | 36 | 18 | 5 | 114 |
-| 360d | 2025-12-25 | 3 | 160 | 40 | 22 | 21 | 164 |
-| last720d | 2024-12-30 | 6 | 215 | 57 | 59 | 54 | 221 |
+| 30d | 2026-11-21 | 0 | 7 | 17 | 0 | 0 | 7 |
+| last60d | 2026-10-22 | 0 | 14 | 22 | 0 | 1 | 19 |
+| 90d | 2026-09-22 | 0 | 34 | 30 | 11 | 2 | 38 |
+| last180d | 2026-06-24 | 1 | 100 | 36 | 18 | 5 | 103 |
+| 360d | 2025-12-26 | 3 | 160 | 40 | 22 | 21 | 164 |
+| last720d | 2024-12-31 | 6 | 215 | 57 | 59 | 54 | 221 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:14:35Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:50:54Z._
