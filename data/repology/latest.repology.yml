@@ -1,3 +1,14 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: wabt
+  binname: wabt
+  visiblename: wabt
+  version: 1.0.42
+  origversion: 1.0.42-2
+  status: newest
+  summary: 'The WebAssembly Binary Toolkit: a suite of tools for WebAssembly'
+  licenses:
+    - Apache-2.0
 - repo: manjaro_unstable
   subrepo: extra
   srcname: wabt
@@ -9,22 +20,6 @@
   summary: 'The WebAssembly Binary Toolkit: a suite of tools for WebAssembly'
   licenses:
     - Apache-2.0
-- repo: alt_p11
-  srcname: wabt
-  binnames:
-    - wabt
-    - wabt-debuginfo
-  visiblename: wabt
-  version: 1.0.41
-  origversion: 1.0.41-alt1
-  status: outdated
-  summary: The WebAssembly Binary Toolkit
-  maintainers:
-    - rx1513@altlinux.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Other
 - repo: alpine_edge
   subrepo: testing
   srcname: wabt
@@ -51,6 +46,22 @@
     - alpine@ptrcnull.me
   licenses:
     - Apache-2.0
+- repo: alt_p11
+  srcname: wabt
+  binnames:
+    - wabt
+    - wabt-debuginfo
+  visiblename: wabt
+  version: 1.0.41
+  origversion: 1.0.41-alt1
+  status: outdated
+  summary: The WebAssembly Binary Toolkit
+  maintainers:
+    - rx1513@altlinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Other
 - repo: altsisyphus
   srcname: wabt
   binnames:
@@ -88,6 +99,17 @@
   summary: The WebAssembly binary toolkit
   maintainers:
     - chocobo1@aur
+  licenses:
+    - Apache-2.0
+- repo: artix
+  subrepo: world
+  srcname: wabt
+  binname: wabt
+  visiblename: wabt
+  version: 1.0.42
+  origversion: 1.0.42-2
+  status: newest
+  summary: 'The WebAssembly Binary Toolkit: a suite of tools for WebAssembly'
   licenses:
     - Apache-2.0
 - repo: debian_14
@@ -149,6 +171,18 @@
     - Apache-2.0
   categories:
     - Unspecified
+- repo: pkgsrc_2026_2
+  srcname: devel/wabt
+  binname: wabt
+  visiblename: devel/wabt
+  version: 1.0.41
+  origversion: null
+  status: outdated
+  summary: The WebAssembly Binary Toolkit
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: fedora_45
   subrepo: release
   srcname: wabt
@@ -181,26 +215,14 @@
   srcname: www/wabt
   binname: wabt
   visiblename: www/wabt
-  version: 1.0.41
-  origversion: 1.0.41_1
-  status: outdated
+  version: 1.0.42
+  origversion: null
+  status: newest
   summary: WebAssembly Binary Toolkit
   maintainers:
     - yuri@freebsd.org
   categories:
     - www
-- repo: pkgsrc_current
-  srcname: devel/wabt
-  binname: wabt
-  visiblename: devel/wabt
-  version: 1.0.42
-  origversion: null
-  status: newest
-  summary: The WebAssembly Binary Toolkit
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
 - repo: homebrew
   srcname: wabt
   visiblename: wabt
@@ -238,17 +260,6 @@
   categories:
     - lang
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: wabt
-  binname: wabt
-  visiblename: wabt
-  version: 1.0.42
-  origversion: 1.0.42-2
-  status: newest
-  summary: 'The WebAssembly Binary Toolkit: a suite of tools for WebAssembly'
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
   subrepo: extra
   srcname: wabt
   binname: wabt
@@ -370,7 +381,7 @@
     - Apache-2.0
   categories:
     - Development/Tools
-- repo: pkgsrc_2026_2
+- repo: pkgsrc_2026_3
   srcname: devel/wabt
   binname: wabt
   visiblename: devel/wabt
@@ -382,13 +393,13 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_2026_3
+- repo: pkgsrc_current
   srcname: devel/wabt
   binname: wabt
   visiblename: devel/wabt
-  version: 1.0.41
+  version: 1.0.42
   origversion: null
-  status: outdated
+  status: newest
   summary: The WebAssembly Binary Toolkit
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -520,6 +531,18 @@
   summary: The WebAssembly Binary Toolkit
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: wabt-git
+  binname: wabt-git
+  visiblename: wabt-git
+  version: 1.0.39.r16.g6ca912cf
+  origversion: 1.0.39.r16.g6ca912cf-1
+  status: rolling
+  summary: The WebAssembly binary toolkit
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - Apache-2.0
 - repo: vcpkg
   srcname: wabt
   visiblename: wabt
@@ -555,19 +578,45 @@
   summary: WebAssembly Binary Toolkit
   categories:
     - Libs
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+- repo: nix_stable_25_05
+  srcname: wabt
+  visiblename: wabt
+  version: 1.0.37
+  origversion: null
+  status: outdated
+  summary: WebAssembly Binary Toolkit
+  maintainers:
+    - leo@gaspard.io
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: wabt
+  visiblename: wabt
+  version: 1.0.37
+  origversion: null
+  status: outdated
+  summary: WebAssembly Binary Toolkit
+  maintainers:
+    - leo@gaspard.io
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
   srcname: wabt
   binnames:
     - wabt
   visiblename: wabt
-  version: 1.0.20
-  origversion: 1.0.20-1
+  version: 1.0.36+~cs1.0.36
+  origversion: 1.0.36+dfsg+~cs1.0.36-2
   status: outdated
   maintainers:
-    - apo@debian.org
+    - pkg-javascript-devel@lists.alioth.debian.org
+    - rouca@debian.org
+    - yadd@debian.org
   categories:
-    - devel
+    - misc
   vulnerable: true
 - repo: apertis_v2026
   subrepo: v2026/development
@@ -920,30 +969,6 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: nix_stable_25_05
-  srcname: wabt
-  visiblename: wabt
-  version: 1.0.37
-  origversion: null
-  status: outdated
-  summary: WebAssembly Binary Toolkit
-  maintainers:
-    - leo@gaspard.io
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: wabt
-  visiblename: wabt
-  version: 1.0.37
-  origversion: null
-  status: outdated
-  summary: WebAssembly Binary Toolkit
-  maintainers:
-    - leo@gaspard.io
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: pardus_21
   subrepo: main
   srcname: wabt
@@ -955,22 +980,6 @@
   status: outdated
   maintainers:
     - apo@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: wabt
-  binnames:
-    - wabt
-  visiblename: wabt
-  version: 1.0.36+~cs1.0.36
-  origversion: 1.0.36+dfsg+~cs1.0.36-2
-  status: outdated
-  maintainers:
-    - pkg-javascript-devel@lists.alioth.debian.org
-    - rouca@debian.org
-    - yadd@debian.org
   categories:
     - misc
   vulnerable: true
@@ -989,6 +998,20 @@
     - yadd@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: wabt
+  binnames:
+    - wabt
+  visiblename: wabt
+  version: 1.0.20
+  origversion: 1.0.20-1
+  status: outdated
+  maintainers:
+    - apo@debian.org
+  categories:
+    - devel
   vulnerable: true
 - repo: pureos_landing
   subrepo: landing/main
