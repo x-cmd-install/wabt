@@ -14,11 +14,11 @@ x install wabt
 
 ## Code insight
 
-Total: **98,512** lines of code across **213** files in the top 5 languages.
+Total: **98,513** lines of code across **213** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 48,537 | 2,784 | 6,497 | 83 |
+| Cpp | 48,538 | 2,784 | 6,497 | 83 |
 | WebAssembly | 28,213 | 305 | 1,854 | 36 |
 | CHeader | 9,029 | 2,031 | 1,949 | 63 |
 | C | 3,887 | 404 | 591 | 17 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.42` (2026-09-15)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-30
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 8,248 · **Forks**: 865 · **Open issues**: 889 · **Contributors**: 198
+- **Stars**: 8,252 · **Forks**: 866 · **Open issues**: 889 · **Contributors**: 200
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 1776 · **Open PRs**: 90 · **Closed issues**: 698 · **Open issues**: 191 · **Commits**: 2676
+- **Releases**: 42 · **Merged PRs**: 1778 · **Open PRs**: 90 · **Closed issues**: 698 · **Open issues**: 191 · **Commits**: 2678
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 4 | 28 | 0 | 18 | 4 |
-| last60d | 2026-10-30 | 0 | 11 | 34 | 0 | 18 | 15 |
-| 90d | 2026-09-30 | 0 | 32 | 41 | 11 | 20 | 35 |
-| last180d | 2026-07-02 | 1 | 97 | 48 | 17 | 23 | 97 |
-| 360d | 2026-01-03 | 3 | 160 | 53 | 22 | 39 | 164 |
-| last720d | 2025-01-08 | 6 | 215 | 70 | 59 | 70 | 221 |
+| 30d | 2026-11-30 | 0 | 6 | 28 | 0 | 18 | 6 |
+| last60d | 2026-10-31 | 0 | 13 | 34 | 0 | 18 | 17 |
+| 90d | 2026-10-01 | 0 | 33 | 41 | 11 | 20 | 37 |
+| last180d | 2026-07-03 | 1 | 95 | 48 | 17 | 23 | 99 |
+| 360d | 2026-01-04 | 3 | 162 | 53 | 22 | 39 | 166 |
+| last720d | 2025-01-09 | 6 | 217 | 70 | 59 | 69 | 223 |
 
 ## Release assets
 
@@ -81,6 +81,24 @@ Lowest-scoring checks:
 | [wabt-1.0.42.tar.xz](https://github.com/WebAssembly/wabt/releases/download/1.0.42/wabt-1.0.42.tar.xz) | 7.2 MiB | `other` |
 | [wabt-1.0.42.tar.xz.sha256](https://github.com/WebAssembly/wabt/releases/download/1.0.42/wabt-1.0.42.tar.xz.sha256) | 85 B | `other` |
 
+## Distribution status
+
+Reported by **90** distros on [repology.org](https://repology.org/project/wabt). **26** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.0.42+~cs1.0.39` | ⚠️ outdated |
+| Debian 14 | `1.0.42+~cs1.0.39` | ⚠️ outdated |
+| Debian 13 | `1.0.36+~cs1.0.36` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.0.36+~cs1.0.36` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.0.34+dsfg2+~cs1.0.32` | ⚠️ outdated |
+| Arch | `1.0.42` | ✅ latest |
+| Homebrew | `1.0.42` | ✅ latest |
+| Fedora rawhide | `1.0.42` | ✅ latest |
+| Nix unstable | `1.0.41` | ⚠️ outdated |
+| Void | `1.0.41` | ⚠️ outdated |
+| Alpine edge | `1.0.41` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wabt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +108,4 @@ Install metadata for wabt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:20:15Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:44:27Z._
